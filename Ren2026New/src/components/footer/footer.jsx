@@ -43,7 +43,7 @@ const Footer = () => {
               {/* <div className="logo-box" /> */}
               <div className="logo-box">
                 <img 
-                  src="https://ren2026-assests.b-cdn.net/rlogo.webp" 
+                  src="/heroSection/logo.webp" 
                   alt="Renaissance Logo" 
                   style={{ width: '100%', height: '100%', objectFit: 'contain' }} 
                   loading="lazy"
@@ -54,7 +54,7 @@ const Footer = () => {
               {/* JECRC logo frame (same size as Renaissance logo) */}
               <div className="logo-box">
                 <img 
-                  src="https://ren2026-assests.b-cdn.net/jecrc.webp" 
+                  src="/heroSection/image.png" 
                   alt="JECRC Logo" 
                   style={{ width: '100%', height: '100%', objectFit: 'contain' }} 
                   loading="lazy"

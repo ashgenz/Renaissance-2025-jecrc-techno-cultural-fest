@@ -23,12 +23,12 @@ const Hero = () => {
             {/* 1. Mobile Image: Shows hero2.webp when screen is 768px or smaller */}
             <source 
             media="(max-width: 950px)" 
-            srcSet="https://ren2026-assests.b-cdn.net/VERTICAL.webp"
+            srcSet="/heroSection/hero2.webp"
 />
             
             {/* 2. Desktop Image: Shows hero.webp by default (larger screens) */}
             <img 
-              src="https://ren2026-assests.b-cdn.net/output-web.webp"
+              src="/heroSection/hero.webp"
               alt="Hero" 
               className="hero-image"
               decoding="sync" 

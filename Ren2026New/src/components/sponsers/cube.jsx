@@ -9,9 +9,9 @@ const Cube = () => {
   const images = {
     // Note: In React/Vite, use absolute paths from the 'public' folder
     // e.g., "/sponsers/imagine.png" instead of "../../public/..."
-    pair1: "https://ren2026-assests.b-cdn.net/rlogo.webp",
-    pair3: "https://ren2026-assests.b-cdn.net/hpe1.webp",
-    pair2: "https://ren2026-assests.b-cdn.net/krafton.webp",
+    pair1: "/sponsers/hpe.png",
+    pair3: "/sponsers/ktm.jpg",
+    pair2: "/sponsers/imagine.png",
   };
 
   // 🖼️ BACKGROUND CONFIGURATION

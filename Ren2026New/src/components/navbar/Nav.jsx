@@ -57,7 +57,7 @@ export default function Nav() {
     }}
   >
     <img
-      src="https://ren2026-assests.b-cdn.net/rlogo.webp"   // change path if needed
+      src="/heroSection/logo2.png"   // change path if needed
       alt="Logo"
       fetchpriority="high"
       style={{

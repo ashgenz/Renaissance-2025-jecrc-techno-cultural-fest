@@ -61,19 +61,19 @@ const celebrities = [
   { 
     name: "DJ RICHAL", 
     title: "DJ NIGHT", 
-    image: "https://ren2026-assests.b-cdn.net/Richal.webp", 
+    image: "/heroSection/richal.png", 
     color: "#FF3B8F" 
   },
   { 
     name: "BISMIL", 
     title: "CELEBRITY NIGHT", 
-    image: "https://ren2026-assests.b-cdn.net/bismil.webp",
+    image: "/heroSection/bismil.png",
     color: "#00E5FF" 
   },
   { 
     name: "SAGAR LALWANI", 
     title: "CONCERT NIGHT", 
-    image: "https://ren2026-assests.b-cdn.net/Sagar.webp",
+    image: "/heroSection/sagar.png",
     color: "#7cff18"
   }
 ];

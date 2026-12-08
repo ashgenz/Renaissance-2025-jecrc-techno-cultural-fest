@@ -9,7 +9,7 @@ const MiniGallery = () => {
     { img: getAsset("/mini-gallery/3.webp"), title: "SINGING" },
     { img: getAsset("/mini-gallery/4.webp"), title: "FASHION" },
     { img: getAsset("/mini-gallery/5.webp"), title: "LIVE MUSIC" },
-    { img: "https://ren2026-assests.b-cdn.net/img17.webp", title: "TECH EVENTS" }
+    { img: "/mini-gallery/tech.png", title: "TECH EVENTS" }
   ];
 
   const bgImage = getAsset("/mini-gallery/bg5.webp");
